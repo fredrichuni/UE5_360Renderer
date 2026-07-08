@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Bauer_360Renderer",
+	"Description": "360Renderer",
+	"Category": "Other",
+	"CreatedBy": "CH",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "Bauer_360Renderer",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
